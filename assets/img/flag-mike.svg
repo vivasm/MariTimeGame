@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs><clipPath id="outline"><path d="M0,0 H300 V200 H0 Z"/></clipPath></defs>
+  <g clip-path="url(#outline)">
+    <rect x="0" y="0" width="300" height="200" fill="#003DA5"/>
+    <path d="M0,0 L300,200 M300,0 L0,200" stroke="#FFFFFF" stroke-width="36" fill="none"/>
+  </g>
+</svg>
